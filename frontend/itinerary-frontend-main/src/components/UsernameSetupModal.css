@@ -1,0 +1,82 @@
+.username-setup-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2000;
+  padding: 1rem;
+}
+
+.username-setup-modal {
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+  max-width: 600px;
+  width: 100%;
+  overflow: hidden;
+}
+
+.setup-header {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 2rem;
+  text-align: center;
+}
+
+.setup-header h2 {
+  margin: 0 0 0.5rem 0;
+  font-size: 1.75rem;
+  font-weight: 600;
+}
+
+.setup-header p {
+  margin: 0;
+  opacity: 0.9;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+/* Override the modal styles for the setup modal */
+.username-setup-modal .username-selection {
+  box-shadow: none;
+  border-radius: 0;
+  margin: 0;
+  padding: 2rem;
+}
+
+.username-setup-modal .username-selection-content h2 {
+  display: none; /* Hide the duplicate title */
+}
+
+.username-setup-modal .description {
+  display: none; /* Hide the duplicate description */
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .username-setup-modal {
+    margin: 1rem;
+    border-radius: 12px;
+  }
+  
+  .setup-header {
+    padding: 1.5rem;
+  }
+  
+  .setup-header h2 {
+    font-size: 1.5rem;
+  }
+  
+  .setup-header p {
+    font-size: 0.9rem;
+  }
+  
+  .username-setup-modal .username-selection {
+    padding: 1.5rem;
+  }
+} 
